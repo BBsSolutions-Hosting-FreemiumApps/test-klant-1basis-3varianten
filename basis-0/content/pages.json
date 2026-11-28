@@ -3,8 +3,8 @@
     "layer": "basis-0",
     "role": "content-source",
     "language": "nl",
-    "brandName": "[Klantnaam]",
-    "domain": "https://www.klantnaam.nl"
+    "brandName": "Studio Noordtest",
+    "domain": "https://www.studionoordtest.nl"
   },
   "navigation": {
     "header": [
@@ -33,13 +33,13 @@
     {
       "id": "home",
       "slug": "/",
-      "title": "[Klantnaam] — Heldere oplossingen die direct werken",
-      "description": "Kernomschrijving van het aanbod, de doelgroep en het belangrijkste resultaat voor de klant.",
+      "title": "Studio Noordtest — Praktische websites die direct werken",
+      "description": "Studio Noordtest maakt praktische maatwerkwebsites, snelle landingspagina's en heldere digitale oplossingen voor ondernemers die direct resultaat willen.",
       "sections": [
         {
           "type": "hero",
-          "heading": "Sterke hoofdtitel voor de klant",
-          "subheading": "Korte ondersteunende zin over wat de klant krijgt en waarom het relevant is.",
+          "heading": "Praktische maatwerkwebsites, snelle landingspagina's en heldere digitale oplossingen",
+          "subheading": "Studio Noordtest denkt met je mee, bouwt snel en levert een website die direct converteert — van losse landingspagina tot complete site.",
           "ctaKey": "primary"
         },
         {
@@ -47,16 +47,16 @@
           "heading": "Belangrijkste voordelen",
           "items": [
             {
-              "title": "Voordeel 1",
-              "body": "Korte, concrete toelichting op het eerste kernpunt."
+              "title": "Maatwerkwebsites",
+              "body": "Een website die exact aansluit bij jouw aanbod, doelgroep en huisstijl — geen standaard template."
             },
             {
-              "title": "Voordeel 2",
-              "body": "Korte, concrete toelichting op het tweede kernpunt."
+              "title": "Snelle landingspagina's",
+              "body": "Gericht op conversie: één pagina, één boodschap, direct resultaat."
             },
             {
-              "title": "Voordeel 3",
-              "body": "Korte, concrete toelichting op het derde kernpunt."
+              "title": "Heldere digitale oplossingen",
+              "body": "Van contactformulier tot complete workflow: begrijpelijk, snel en betrouwbaar."
             }
           ]
         }
@@ -65,7 +65,7 @@
     {
       "id": "diensten",
       "slug": "/diensten",
-      "title": "Diensten — [Klantnaam]",
+      "title": "Diensten — Studio Noordtest",
       "description": "Overzicht van de belangrijkste diensten en werkwijze.",
       "sections": [
         {
@@ -78,7 +78,7 @@
     {
       "id": "contact",
       "slug": "/contact",
-      "title": "Contact — [Klantnaam]",
+      "title": "Contact — Studio Noordtest",
       "description": "Neem direct contact op voor vragen of een vrijblijvend gesprek.",
       "sections": [
         {

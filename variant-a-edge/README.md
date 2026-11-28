@@ -1,6 +1,6 @@
 # Variant A: Edge / Astro / HTML5
 
-**Status:** `STANDBY` (tenzij anders vermeld in `STATUS.md`)
+**Status:** `STANDBY` / `TEST` — volgens `STATUS.md` is momenteel **Variant B (WordPress) LIVE**; Variant A draait alleen op staging/preview (maximaal 1 variant live).
 
 ## Overzicht
 Deze variant gebruikte **Astro** of pure **HTML5/CSS/JS** voor een statische, light-weight opzet. De opmaak en structuur zijn gebaseerd op de centrale bron in `basis-0/`.
@@ -8,6 +8,10 @@ Deze variant gebruikte **Astro** of pure **HTML5/CSS/JS** voor een statische, li
 ## Gebruikte bronnen uit Basis 0
 - **Tokens:** `basis-0/tokens/tokens.css` (CSS custom properties voor kleuren, fonts, spacing, etc.)
 - **Content:** `basis-0/content/pages.json` (structuur en teksten voor alle pagina's)
+## Sync Studio Noordtest (2026-11-28) — TEST-preview
+- `index.html` in deze map is een test-/previewbestand dat **live koppelt** naar de bron: styles via `<link href="../basis-0/tokens/tokens.css">` en content via `fetch('../basis-0/content/pages.json')`. Er is geen kopie van tokens/content in deze variant en `basis-0/` is hierbij **ongewijzigd** gelaten.
+- De preview toont merknaam/domein, navigatie, CTA's, hero, highlights, page-header en contact-block van **Studio Noordtest** (`https://www.studionoordtest.nl`) in het teal testpalette (primary `#0f766e`). Alle stijlen gebruiken alleen token-variabelen; er zijn geen hardcoded kleurwaarden.
+- Testlokaal: serveer de repo-root (bijv. `npx serve .` of `python -m http.server`) en open `/variant-a-edge/index.html`. Controleer desktop/mobiel, links en console-fouten.
 
 ## Werkwijze
 1. **Synchronisatie:** Haal altijd de nieuwste versie van `tokens.css` en `pages.json` op voordat je wijzigingen doorvoert.

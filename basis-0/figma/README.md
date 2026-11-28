@@ -3,8 +3,8 @@
 Deze map bewaart de ontwerpafspraken en bronlinks voor het Figma-bestand dat hoort bij **Basis 0**. Design tokens (`basis-0/tokens/tokens.css` en `basis-0/tokens/tokens.json`) en content (`basis-0/content/pages.json`) blijven leidend voor de synchronisatie naar de varianten.
 
 ## Project- en ontwerpgegevens
-- **Klant / Project:** [Klantnaam]
-- **Figma-bestand:** [Plak hier de URL naar het Figma-bestand]
+- **Klant / Project:** Studio Noordtest — https://www.studionoordtest.nl
+- **Figma-bestand:** [PLACEHOLDER] `https://www.figma.com/design/PLACEHOLDER/studio-noordtest` — plak hier de definitieve Figma-URL zodra het bestand bestaat
 - **Laatste token-sync:** 2026-11-28
 
 ## Afspraken voor tokens en export
