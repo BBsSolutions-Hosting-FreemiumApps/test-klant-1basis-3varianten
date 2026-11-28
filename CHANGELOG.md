@@ -47,3 +47,15 @@ Alle structurele, visuele en tekstuele wijzigingen worden eerst in `basis-0/` do
 - [x] Variant A (Edge / Astro)
 - [ ] Variant B (WordPress)
 - [ ] Variant C (Next.js / App)
+
+## [2026-11-28] - STATUS.md bijgewerkt voor testronde Studio Noordtest
+### Gewijzigd
+- `STATUS.md`: titel hersteld naar `# Project Status — Studio Noordtest`; live domein bijgewerkt naar `https://www.studionoordtest.nl`; staging-URLs naar `a-studionoordtest.pages.dev` / `app-studionoordtest.vercel.app`; sync-kolom toegevoegd. **1-Live-regel behouden:** Variant B (WordPress) blijft de enige `LIVE`-variant; Variant A (`STANDBY`/`TEST`, gesynct met `basis-0/` in commit `93c8cb4`) en Variant C (`STANDBY`, niet gesynct) nadrukkelijk als zodanig gemarkeerd. Duidelijk vermeld dat Variant B (LIVE) nog niet is gesynct met de nieuwste Studio Noordtest-bron.
+
+### Governance-check
+- `basis-0/`, `variant-a-edge/`, `variant-b-wordpress/` en `variant-c-app/` zijn **niet aangeraakt**; alleen `STATUS.md` en `CHANGELOG.md` gewijzigd.
+
+### Sync-status naar varianten
+- [x] Variant A (Edge / Astro) — commit `93c8cb4`
+- [ ] Variant B (WordPress) — LIVE, nog niet gesynct met nieuwste bron
+- [ ] Variant C (Next.js / App)
